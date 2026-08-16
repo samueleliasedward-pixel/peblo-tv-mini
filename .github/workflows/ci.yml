@@ -1,0 +1,90 @@
+﻿name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:14
+        env:
+          POSTGRES_USER: peblo
+          POSTGRES_PASSWORD: peblo123
+          POSTGRES_DB: peblo_tv
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: |
+          cd backend
+          pip install -r requirements.txt
+      
+      - name: Lint
+        run: |
+          cd backend
+          # Add flake8 or ruff
+      
+      - name: Test
+        run: |
+          cd backend
+          pytest
+        env:
+          DATABASE_URL: postgresql://peblo:peblo123@localhost:5432/peblo_tv
+
+  cms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Node
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      
+      - name: Install dependencies
+        run: |
+          cd frontend-cms
+          npm ci
+      
+      - name: Build
+        run: |
+          cd frontend-cms
+          npm run build
+
+  viewer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Node
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+      
+      - name: Install dependencies
+        run: |
+          cd frontend-viewer
+          npm ci
+      
+      - name: Build
+        run: |
+          cd frontend-viewer
+          npm run build

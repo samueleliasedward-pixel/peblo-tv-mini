@@ -1,0 +1,144 @@
+﻿/* =========================================================
+   HERO - CINEMATIC BANNER
+   NO GIANT GLASS PANEL - SHARP AND PREMIUM
+   ========================================================= */
+
+.hero-card {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: transparent;
+  box-shadow: 0 25px 70px rgba(42, 66, 94, 0.16);
+  isolation: isolate;
+}
+
+/* Dark cinematic gradient over image - NO GLASS */
+.hero-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 24, 42, 0.72) 0%,
+      rgba(12, 24, 42, 0.48) 30%,
+      rgba(12, 24, 42, 0.18) 58%,
+      rgba(12, 24, 42, 0.04) 100%
+    );
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.01);
+  transition: transform 1s ease;
+}
+
+.hero-card:hover .hero-image {
+  transform: scale(1.035);
+}
+
+/* HERO CONTENT - NO GLASS, NO BLUR */
+.hero-content {
+  position: relative;
+  z-index: 3;
+  min-height: 520px;
+  max-width: 58%;
+  padding: 50px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: transparent;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: none;
+}
+
+/* Small glass label - okay */
+.hero-label {
+  width: fit-content;
+  padding: 7px 14px;
+  margin-bottom: 16px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.30);
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  max-width: 600px;
+  color: white;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.05;
+  margin-bottom: 16px;
+  letter-spacing: -1.2px;
+  text-shadow: 0 3px 20px rgba(0, 0, 0, 0.35);
+}
+
+.hero-description {
+  max-width: 470px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 17px;
+  line-height: 1.65;
+  margin-bottom: 28px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.30);
+}
+
+/* HERO BUTTONS - Small glass/solid */
+.hero-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.92);
+  color: #17263a;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-btn-primary:hover {
+  transform: translateY(-3px);
+  background: white;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.18);
+}
+
+.hero-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.13);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.hero-btn-secondary:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.22);
+}

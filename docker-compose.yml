@@ -1,0 +1,69 @@
+﻿services:
+  db:
+    image: postgres:14-alpine
+    container_name: peblo-db
+    environment:
+      POSTGRES_USER: peblo
+      POSTGRES_PASSWORD: peblo123
+      POSTGRES_DB: peblo_tv
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U peblo -d peblo_tv"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: peblo-api
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://peblo:peblo123@db:5432/peblo_tv
+      SECRET_KEY: peblo-tv-super-secret-key-2024
+      ENVIRONMENT: production
+      CORS_ORIGINS: '["http://localhost:3000","http://localhost:3001","http://localhost:3002","http://localhost:3003","http://localhost:3004"]'
+      STORAGE_TYPE: local
+      LOCAL_STORAGE_PATH: /app/uploads
+    volumes:
+      - ./backend/uploads:/app/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    command: >
+      sh -c "alembic upgrade head &&
+             python scripts/create_users.py &&
+             python scripts/import_seed.py &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000"
+
+  cms:
+    build:
+      context: ./frontend-cms
+      dockerfile: Dockerfile
+    container_name: peblo-cms
+    ports:
+      - "3000:3000"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    depends_on:
+      - backend
+
+  viewer:
+    build:
+      context: ./frontend-viewer
+      dockerfile: Dockerfile
+    container_name: peblo-viewer
+    ports:
+      - "3001:3001"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:

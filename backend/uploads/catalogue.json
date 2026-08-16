@@ -1,0 +1,2096 @@
+{
+  "sections": [
+    {
+      "name": "featured",
+      "shows": [
+        {
+          "id": 1,
+          "title": "Moti's Many Lives",
+          "slug": "motis-many-lives",
+          "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 1,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 510,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "banner": {
+                      "url": "/uploads/banner/motis-many-lives.jpg",
+                      "width": 1280,
+                      "height": 720
+                    },
+                    "poster": {
+                      "url": "/uploads/poster/motis-many-lives.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 2,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 480,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e01",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 3,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 540,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 4,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 660,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e02",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 5,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 6,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e03",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 7,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 600,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 8,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e04",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 9,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 510,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 10,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 600,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e05",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 11,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 12,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 600,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e06",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 13,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 480,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 14,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 15,
+                  "episode_number": 9,
+                  "title": "Songs of the Sea",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 420,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e09",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Songs of the Sea",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/songs-of-the-sea.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 16,
+                  "episode_number": 10,
+                  "title": "The Paper Boat",
+                  "synopsis": "Moti the dog is reborn across India, making new friends in every state.",
+                  "duration_seconds": 540,
+                  "category": "adventure",
+                  "content_group": "motis-many-lives-s01e10",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Paper Boat",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-paper-boat.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "series",
+      "shows": [
+        {
+          "id": 2,
+          "title": "Tiny Tales by Banyan Dadi",
+          "slug": "tiny-tales-banyan-dadi",
+          "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 17,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 540,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/tiny-tales.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 18,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 420,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e01",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 19,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 480,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 20,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 420,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e02",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 21,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 600,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 22,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 540,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e03",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 23,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 420,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 24,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 600,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e04",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 25,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 420,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 26,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 480,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e05",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 27,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 660,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 28,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 660,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e06",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 29,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 600,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 30,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 420,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 31,
+                  "episode_number": 9,
+                  "title": "Songs of the Sea",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 600,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e09",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Songs of the Sea",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/songs-of-the-sea.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 32,
+                  "episode_number": 10,
+                  "title": "The Paper Boat",
+                  "synopsis": "Banyan Dadi tells short bedtime tales under the old banyan tree.",
+                  "duration_seconds": 600,
+                  "category": "stories",
+                  "content_group": "tiny-tales-banyan-dadi-s01e10",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Paper Boat",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-paper-boat.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "title": "Curious Cubs",
+          "slug": "curious-cubs",
+          "synopsis": "Two cubs ask big questions about the natural world.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 68,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 600,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/curious-cubs.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 69,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 540,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 70,
+                  "episode_number": 3,
+                  "title": "A BRIDGE OF STONES",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 510,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A BRIDGE OF STONES",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {}
+                },
+                {
+                  "id": 71,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 510,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 72,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 480,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 73,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 480,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 74,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 660,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 75,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "Two cubs ask big questions about the natural world.",
+                  "duration_seconds": 480,
+                  "category": "science",
+                  "content_group": "curious-cubs-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "title": "Number Nest",
+          "slug": "number-nest",
+          "synopsis": "Playful stories that sneak in early number sense.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 76,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 420,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/number-nest.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 77,
+                  "episode_number": 2,
+                  "title": "rain on the roof",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 600,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "rain on the roof",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {}
+                },
+                {
+                  "id": 78,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 510,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 79,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 600,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 80,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 540,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 81,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Playful stories that sneak in early number sense.",
+                  "duration_seconds": 510,
+                  "category": "maths",
+                  "content_group": "number-nest-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "minisodes",
+      "shows": [
+        {
+          "id": 3,
+          "title": "Discover India with Moti",
+          "slug": "discover-india-with-moti",
+          "synopsis": "Quick hops across Indian states with Moti as your guide.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 33,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 540,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/discover-india.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 34,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 420,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 35,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 480,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 36,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 600,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 37,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 480,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 38,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 510,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 39,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 540,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 40,
+                  "episode_number": 9,
+                  "title": "Songs of the Sea",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 480,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e09",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Songs of the Sea",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/songs-of-the-sea.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 41,
+                  "episode_number": 10,
+                  "title": "The Paper Boat",
+                  "synopsis": "Quick hops across Indian states with Moti as your guide.",
+                  "duration_seconds": 600,
+                  "category": "travel",
+                  "content_group": "discover-india-with-moti-s01e10",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Paper Boat",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-paper-boat.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "songs",
+      "shows": [
+        {
+          "id": 4,
+          "title": "Peblo Songs",
+          "slug": "peblo-songs",
+          "synopsis": "Catchy singalongs for little learners.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 42,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 420,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/peblo-songs.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 43,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e01",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 44,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 510,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 45,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e02",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 46,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 660,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 47,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 480,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e03",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 48,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 420,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 49,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e04",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 50,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 51,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 660,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e05",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 52,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 480,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 53,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 510,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e06",
+                  "language": "hi",
+                  "languages": [
+                    {
+                      "language": "hi",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 54,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 420,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 55,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 56,
+                  "episode_number": 9,
+                  "title": "Songs of the Sea",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 660,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e09",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Songs of the Sea",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/songs-of-the-sea.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 57,
+                  "episode_number": 10,
+                  "title": "The Paper Boat",
+                  "synopsis": "Catchy singalongs for little learners.",
+                  "duration_seconds": 420,
+                  "category": "music",
+                  "content_group": "peblo-songs-s01e10",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Paper Boat",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-paper-boat.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "title": "Peblo Songs ? Lyrical",
+          "slug": "peblo-songs-lyrical",
+          "synopsis": "The same songs with words on screen to read along.",
+          "seasons": [
+            {
+              "season_number": 1,
+              "title": "Season 1",
+              "episodes": [
+                {
+                  "id": 58,
+                  "episode_number": 1,
+                  "title": "The Lost Kite",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e01",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Lost Kite",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "poster": {
+                      "url": "/uploads/poster/peblo-songs-lyrical.jpg",
+                      "width": 600,
+                      "height": 900
+                    },
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-Lost-kite.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 59,
+                  "episode_number": 2,
+                  "title": "Rain on the Roof",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 420,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e02",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Rain on the Roof",
+                      "duration_seconds": 420
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/snowy-surprise.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 60,
+                  "episode_number": 3,
+                  "title": "A Bridge of Stones",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e03",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "A Bridge of Stones",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/Delhi-Diaries.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 61,
+                  "episode_number": 4,
+                  "title": "The Midnight Market",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 480,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e04",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Midnight Market",
+                      "duration_seconds": 480
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/The-talking-peepal.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 62,
+                  "episode_number": 5,
+                  "title": "Footprints in Flour",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 540,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e05",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Footprints in Flour",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/If-you-are-happy.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 63,
+                  "episode_number": 6,
+                  "title": "The Whistling Well",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 660,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e06",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Whistling Well",
+                      "duration_seconds": 660
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/counting-fun.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 64,
+                  "episode_number": 7,
+                  "title": "Grandmother's Map",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 600,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e07",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Grandmother's Map",
+                      "duration_seconds": 600
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/grandmothers-map.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 65,
+                  "episode_number": 8,
+                  "title": "The Runaway Cart",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 540,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e08",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Runaway Cart",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-runaway-cart.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 66,
+                  "episode_number": 9,
+                  "title": "Songs of the Sea",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 510,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e09",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "Songs of the Sea",
+                      "duration_seconds": 510
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/songs-of-the-sea.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                },
+                {
+                  "id": 67,
+                  "episode_number": 10,
+                  "title": "The Paper Boat",
+                  "synopsis": "The same songs with words on screen to read along.",
+                  "duration_seconds": 540,
+                  "category": "music",
+                  "content_group": "peblo-songs-lyrical-s01e10",
+                  "language": "en",
+                  "languages": [
+                    {
+                      "language": "en",
+                      "title": "The Paper Boat",
+                      "duration_seconds": 540
+                    }
+                  ],
+                  "artwork": {
+                    "thumbnail": {
+                      "url": "/uploads/thumbnail/the-paper-boat.jpg",
+                      "width": 640,
+                      "height": 360
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "published_at": "2026-08-15T13:52:57.946707",
+  "total_episodes": 83
+}
