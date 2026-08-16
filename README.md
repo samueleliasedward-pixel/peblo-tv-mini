@@ -213,6 +213,4 @@ This project is for evaluation purposes only.
 
 ---
 
-Built with love for Peblo's take-home challenge
-
 Total Time: ~9 hours
